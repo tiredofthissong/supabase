@@ -1,8 +1,10 @@
 name: Update Dashboard
 
+# Retired 2026-12-08 (see ARCHIVED.md): the Supabase project behind this has
+# been decommissioned and its key revoked, so the nightly schedule is turned
+# off to stop daily failure emails. Left as workflow_dispatch-only rather
+# than deleted, per the "archive, don't delete" rule.
 on:
-  schedule:
-    - cron: "0 6 * * *"  # Runs daily at midnight MT
   workflow_dispatch:      # Allows manual trigger from GitHub
 
 permissions:
